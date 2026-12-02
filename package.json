@@ -1,0 +1,1 @@
+{"description":"Sprout Valley — a tiny original gardening game. Entry for the make.fun best-gardening-game bounty.","devDependencies":{"playwright-core":"^1.65.1"},"license":"MIT","name":"sprout-valley","private":true,"scripts":{"dossier":"MAKEFUN_OUTPUT_DIR=out node main.ts","shots":"node scripts/shots.mjs","smoke":"node scripts/smoke.mjs"},"type":"module","version":"1.0.0"}
